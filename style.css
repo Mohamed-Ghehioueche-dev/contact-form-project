@@ -1,0 +1,230 @@
+@import url('https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap');
+
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body{
+  font-family: var(--font-karla);
+  background-color: var(--color-Green-200-lighter-1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100vh ;
+}  
+:root{
+  --color-Green-200-lighter-1: hsl(148, 38%, 91%);
+  --color-Green-600-medium-1: hsl(169, 82%, 27%);
+  --color-Red-1: #d73c3c;
+  --color-White: hsl(0, 0%, 100%);
+  --color-Grey-500-medium: hsl(186, 15%, 59%);
+  --color-Grey-900-darker: hsl(187, 24%, 22%);
+  --font-karla: "Karla", sans-serif ;
+}
+
+
+.container{
+  background-color: var(--color-White);
+  width: 50%;
+  padding: 20px;
+  border-radius: 12px;
+
+}
+.container form h1{
+  font-size: 1.7rem;
+  font-weight: 700;
+  margin: 10px 0 20px 0;
+}
+.container form input{
+  padding: 15px;
+  margin: 10px 0 0 0;
+  outline: none;
+  border-radius: 8px;
+  border: 1px solid var(--color-Grey-500-medium);
+  transition: all 0.3s ease;
+
+}
+.container form input:hover , .container form input:focus{
+  border-color:  var(--color-Green-600-medium-1);
+}
+
+.container form label{
+  font-size: 1rem;
+  font-weight: 400;
+}
+.username{
+  display: flex;
+  width: 100%;
+  gap: 20px;
+  margin: 20px 0;
+}
+.first , .last{
+  width: 100%;
+}
+.username input{
+  width: 100%;
+}
+
+.email{
+  display: block;
+  width: 100%;
+}
+.emailbox{
+  margin-bottom: 20px;
+}
+.checkbox{
+  display: flex;
+  width: 100%;
+  gap: 20px;
+}
+.check1, .check2{
+  width: 100%;
+  border: 1px solid var(--color-Grey-500-medium);
+  border-radius: 8px;
+  padding: 10px;
+  margin: 10px 0 0 0;
+  display: flex;
+  align-items: center;
+  transition: all 0.3s ease;
+
+}
+.check1:hover , .check2:hover , .check1:focus , .check2:focus{
+  border-color: var(--color-Green-600-medium-1);
+}
+
+
+.checkbox input {
+  cursor: pointer;
+
+
+}
+.checkbox label {
+  margin: 0 10px 0 10px;
+  cursor: pointer;
+
+
+}
+.massagebox{
+  margin: 20px 0;
+}
+textarea{
+  display: block;
+  width: 100%;
+  outline: none;
+  resize: none;
+  margin-top: 10px;
+}
+textarea:hover , textarea:focus{
+  border-color: var(--color-Green-600-medium-1);
+}
+.condition{
+  
+  width: 100%;
+  gap: 10px;
+  margin-bottom:5px;
+
+}
+.condition p{
+  margin-top:10px;
+
+}
+
+.button{
+  display: block;
+  width: 100%;
+  padding: 15px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 12px;
+  background-color: var(--color-Green-600-medium-1);
+  color: var(--color-White);
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+.button:hover{
+  background-color: var(--color-Grey-900-darker);
+}
+
+/* error state */
+.error{
+  color: var(--color-Red-1);
+}
+
+
+
+
+
+
+
+
+
+/* succes state sent*/
+.sent{
+  display: none;
+  width: 450px;
+  background-color: var(--color-Grey-900-darker);
+  color: var(--color-White);
+  padding: 20px; 
+  border-radius: 12px;
+  position: fixed;
+  top: 5%;
+  left: 50%;
+  transform: translateX(-50%);
+  box-shadow: 0 5px 20px 0 rgba(44, 44, 44, 0.308);
+  animation: fadein 0.3s ease  both;
+  
+}
+@keyframes fadein {
+  from{
+    opacity: 0;
+  }to{
+    opacity: 1;
+  }
+  
+}
+.sent .text{
+  display: flex;
+  gap: 10px;
+}
+.sent p{
+  font-size: 1rem;
+  font-weight: 400;
+  margin-top: 10px;
+}
+
+
+
+/* mobile */
+
+@media screen and (max-width:835px) {
+  .container{
+  background-color: var(--color-White);
+  /*max-width: 1200px;
+  margin: auto;*/
+  width: 80%;
+  padding: 20px;
+  border-radius: 12px;
+}
+.username{
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 20px;
+  margin: 20px 0;
+}
+.checkbox{
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 20px;
+}
+.sent{
+  width: 80%;
+  
+}
+}

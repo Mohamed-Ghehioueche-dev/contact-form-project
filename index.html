@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <!-- Css -->
+   <link rel="stylesheet" href="style.css">
+  <!-- Javascript -->
+    <script src="script.js" defer></script>
+  <!-- Title -->  
+    <title>Frontend Mentor | Contact form</title>
+  <!-- Icons -->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" /> 
+
+</head>
+<body>
+  
+    <div class="container">
+      <form onsubmit="event.preventDefault()">
+        <h1>Contact Us</h1>
+        <div class="username">
+          <div class="first">
+            <label for="firstName" class="test">First Name *</label>
+            <input type="text" name="firstName" id="firstName">
+            <small class="error"></small>
+          </div>
+
+          <div class="last">
+            <label for="LastName">Last Name *</label>
+            <input type="text" name="LastName" id="LastName">
+            <small class="error"></small>
+          </div>
+        </div>
+        <div class="emailbox">
+          <label for="email">Email Address *</label>
+          <input type="email" name="email" class="email" id="email">
+          <small class="error"></small>
+        </div>
+
+        <label for="querytype">Query Type *</label>
+
+        <div class="checkbox">
+          <div class="check1">
+            <input type="radio" name="check" id="querytype">
+            <label for="querytype">General Enquiry</label>
+          </div>
+          <div class="check2">
+            <input type="radio" name="check" id="Support">
+            <label for="Support">Support Request</label>
+          </div>
+        </div>
+        <small class="error"></small>
+
+        <div class="massagebox">
+          <label for="Message">Message *</label>
+          <textarea name="Message" id="Message" rows="6"></textarea>
+          <small class="error"></small>
+        </div>
+        
+        <div class="condition">
+          <input type="checkbox" name="condition" id="condition">
+          <label>I consent to being contacted by the team *</label>
+          <br>
+          <small class="error"></small>
+        </div>
+        <button type="submit" class="button">Submit</button>
+      </form>
+
+      <!-- box sent successfully -->
+       <div class="sent">
+        <div class="text">
+          <img src="assets/images/icon-success-check.svg" alt="">
+          <h2>Message Sent!</h2>  
+        </div>
+        <p>Thanks for completing the form. We'll be in touch soon!</p>
+       </div>
+
+    </div>
+
+
+</body>
+</html>
